@@ -1,0 +1,6 @@
+1. Custom base36 decoder (D function) - decodes the massive encoded string
+2. Custom bit manipulation (B function, n bit extraction)
+3. Binary data reader (l, J, A, F functions for int32, int8, int16, float)
+4. String decoder (D function for encoded strings)
+5. Massive VM bytecode loader/parser (a function)
+6. Huge instruction dispatch table (J function with 95+ opcodes)
